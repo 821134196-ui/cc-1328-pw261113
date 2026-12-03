@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="580" viewBox="0 0 980 580" role="img" aria-label="误操作窗口总时长对比（跨种子均值，秒）">
+<rect width="980" height="580" fill="#fcfcfb"/>
+<title>误操作窗口总时长对比（跨种子均值，秒）</title>
+<text x="78.0" y="38.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="19" font-weight="700" fill="#0b0b0b" text-anchor="start" class="">误操作窗口总时长对比（跨种子均值，秒）</text>
+<text x="78.0" y="62.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="400" fill="#52514e" text-anchor="start" class="">维护作业区间与地面真值「目标仍通电」区间的重叠时长；越短越安全</text>
+<rect x="592.0" y="77.0" width="13" height="13" rx="3" fill="#2a78d6"/><text x="612.0" y="88.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="start" class="">主机回执策略</text><rect x="724.0" y="77.0" width="13" height="13" rx="3" fill="#eb6834"/><text x="744.0" y="88.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="start" class="">域核对策略</text>
+<line x1="78" x2="952" y1="448.0" y2="448.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="68.0" y="452.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#898781" text-anchor="end" class="tnum">0</text>
+<line x1="78" x2="952" y1="377.6" y2="377.6" stroke="#e1e0d9" stroke-width="1"/>
+<text x="68.0" y="381.6" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#898781" text-anchor="end" class="tnum">10</text>
+<line x1="78" x2="952" y1="307.2" y2="307.2" stroke="#e1e0d9" stroke-width="1"/>
+<text x="68.0" y="311.2" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#898781" text-anchor="end" class="tnum">20</text>
+<line x1="78" x2="952" y1="236.8" y2="236.8" stroke="#e1e0d9" stroke-width="1"/>
+<text x="68.0" y="240.8" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#898781" text-anchor="end" class="tnum">30</text>
+<line x1="78" x2="952" y1="166.4" y2="166.4" stroke="#e1e0d9" stroke-width="1"/>
+<text x="68.0" y="170.4" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#898781" text-anchor="end" class="tnum">40</text>
+<line x1="78" x2="952" y1="96.0" y2="96.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="68.0" y="100.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#898781" text-anchor="end" class="tnum">50</text>
+<line x1="78" x2="78" y1="96" y2="448" stroke="#c3c2b7" stroke-width="1.2"/>
+<line x1="78" x2="952" y1="448" y2="448" stroke="#c3c2b7" stroke-width="1.2"/>
+<text x="22.0" y="272.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="400" fill="#52514e" text-anchor="middle" transform="rotate(-90 22 272.0)" class="">误操作窗口 (s)</text>
+<path d="M105.0,448.0 L105.0,376.9 Q105.0,373.4 108.5,373.4 L131.2,373.4 Q134.7,373.4 134.7,376.9 L134.7,448.0 Z" fill="#2a78d6"><title>主机回执策略 · 共享设备·快速有序: 11 误操作窗口 (s)</title></path>
+<text x="119.8" y="367.4" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="600" fill="#52514e" text-anchor="middle" class="tnum">11</text>
+<rect x="146.2" y="446.0" width="29.7" height="2.5" rx="1" fill="#eb6834"><title>域核对策略 · 共享设备·快速有序: 0</title></rect>
+<text x="161.0" y="440.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="10.5" font-weight="400" fill="#52514e" text-anchor="middle" class="">0</text>
+<text x="140.4" y="474.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#0b0b0b" text-anchor="end" transform="rotate(-24 140.42857142857144 474)" class="">共享设备·快速有序</text>
+<path d="M229.9,448.0 L229.9,262.7 Q229.9,259.2 233.4,259.2 L256.0,259.2 Q259.5,259.2 259.5,262.7 L259.5,448.0 Z" fill="#2a78d6"><title>主机回执策略 · 共享设备·慢机型/悬挂: 27 误操作窗口 (s)</title></path>
+<text x="244.7" y="253.2" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="600" fill="#52514e" text-anchor="middle" class="tnum">27</text>
+<rect x="271.1" y="446.0" width="29.7" height="2.5" rx="1" fill="#eb6834"><title>域核对策略 · 共享设备·慢机型/悬挂: 0</title></rect>
+<text x="285.9" y="440.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="10.5" font-weight="400" fill="#52514e" text-anchor="middle" class="">0</text>
+<text x="265.3" y="474.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#0b0b0b" text-anchor="end" transform="rotate(-24 265.2857142857143 474)" class="">共享设备·慢机型/悬挂</text>
+<path d="M354.7,448.0 L354.7,403.8 Q354.7,400.3 358.2,400.3 L380.9,400.3 Q384.4,400.3 384.4,403.8 L384.4,448.0 Z" fill="#2a78d6"><title>主机回执策略 · 在线批·常规 K=5: 7 误操作窗口 (s)</title></path>
+<text x="369.5" y="394.3" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="600" fill="#52514e" text-anchor="middle" class="tnum">7</text>
+<rect x="395.9" y="446.0" width="29.7" height="2.5" rx="1" fill="#eb6834"><title>域核对策略 · 在线批·常规 K=5: 0</title></rect>
+<text x="410.7" y="440.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="10.5" font-weight="400" fill="#52514e" text-anchor="middle" class="">0</text>
+<text x="390.1" y="474.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#0b0b0b" text-anchor="end" transform="rotate(-24 390.14285714285717 474)" class="">在线批·常规 K=5</text>
+<path d="M479.6,448.0 L479.6,347.5 Q479.6,344.0 483.1,344.0 L505.7,344.0 Q509.2,344.0 509.2,347.5 L509.2,448.0 Z" fill="#2a78d6"><title>主机回执策略 · 在线批·慢机型 K=4: 15 误操作窗口 (s)</title></path>
+<text x="494.4" y="338.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="600" fill="#52514e" text-anchor="middle" class="tnum">15</text>
+<rect x="520.8" y="446.0" width="29.7" height="2.5" rx="1" fill="#eb6834"><title>域核对策略 · 在线批·慢机型 K=4: 0</title></rect>
+<text x="535.6" y="440.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="10.5" font-weight="400" fill="#52514e" text-anchor="middle" class="">0</text>
+<text x="515.0" y="474.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#0b0b0b" text-anchor="end" transform="rotate(-24 515.0 474)" class="">在线批·慢机型 K=4</text>
+<path d="M604.4,448.0 L604.4,347.0 Q604.4,343.5 607.9,343.5 L630.6,343.5 Q634.1,343.5 634.1,347.0 L634.1,448.0 Z" fill="#2a78d6"><title>主机回执策略 · 带外本来断线: 15 误操作窗口 (s)</title></path>
+<text x="619.3" y="337.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="600" fill="#52514e" text-anchor="middle" class="tnum">15</text>
+<rect x="645.6" y="446.0" width="29.7" height="2.5" rx="1" fill="#eb6834"><title>域核对策略 · 带外本来断线: 0</title></rect>
+<text x="660.5" y="440.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="10.5" font-weight="400" fill="#52514e" text-anchor="middle" class="">0</text>
+<text x="639.9" y="474.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#0b0b0b" text-anchor="end" transform="rotate(-24 639.8571428571429 474)" class="">带外本来断线</text>
+<path d="M729.3,448.0 L729.3,296.7 Q729.3,293.2 732.8,293.2 L755.4,293.2 Q758.9,293.2 758.9,296.7 L758.9,448.0 Z" fill="#2a78d6"><title>主机回执策略 · 链路抖动·报告滞后: 22 误操作窗口 (s)</title></path>
+<text x="744.1" y="287.2" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="600" fill="#52514e" text-anchor="middle" class="tnum">22</text>
+<rect x="770.5" y="446.0" width="29.7" height="2.5" rx="1" fill="#eb6834"><title>域核对策略 · 链路抖动·报告滞后: 0</title></rect>
+<text x="785.3" y="440.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="10.5" font-weight="400" fill="#52514e" text-anchor="middle" class="">0</text>
+<text x="764.7" y="474.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#0b0b0b" text-anchor="end" transform="rotate(-24 764.7142857142858 474)" class="">链路抖动·报告滞后</text>
+<path d="M854.1,448.0 L854.1,248.9 Q854.1,245.4 857.6,245.4 L880.3,245.4 Q883.8,245.4 883.8,248.9 L883.8,448.0 Z" fill="#2a78d6"><title>主机回执策略 · 混合舰队（共享+批）: 29 误操作窗口 (s)</title></path>
+<text x="869.0" y="239.4" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="600" fill="#52514e" text-anchor="middle" class="tnum">29</text>
+<rect x="895.3" y="446.0" width="29.7" height="2.5" rx="1" fill="#eb6834"><title>域核对策略 · 混合舰队（共享+批）: 0</title></rect>
+<text x="910.2" y="440.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="10.5" font-weight="400" fill="#52514e" text-anchor="middle" class="">0</text>
+<text x="889.6" y="474.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#0b0b0b" text-anchor="end" transform="rotate(-24 889.5714285714286 474)" class="">混合舰队（共享+批）</text>
+<text x="78.0" y="564.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#898781" text-anchor="start" class="">误操作窗口 = 策略放行维护步骤后、机器在地面真值中真正断电前的暴露区间；域核对策略在全部场景中为 0（断线场景在作业前阻断）。</text>
+</svg>

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="580" viewBox="0 0 980 580" role="img" aria-label="时长 — 误操作窗口权衡（每个点 = 一个场景 × 种子）">
+<rect width="980" height="580" fill="#fcfcfb"/>
+<title>时长 — 误操作窗口权衡（每个点 = 一个场景 × 种子）</title>
+<text x="82.0" y="38.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="19" font-weight="700" fill="#0b0b0b" text-anchor="start" class="">时长 — 误操作窗口权衡（每个点 = 一个场景 × 种子）</text>
+<text x="82.0" y="62.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="400" fill="#52514e" text-anchor="start" class="">左下 = 又快又安全；主机回执策略整体偏左上（快但有暴露），域核对策略贴底（零暴露）</text>
+<rect x="650.0" y="77.0" width="13" height="13" rx="3" fill="#2a78d6"/><text x="670.0" y="88.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="start" class="">主机回执策略</text><rect x="782.0" y="77.0" width="13" height="13" rx="3" fill="#eb6834"/><text x="802.0" y="88.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="start" class="">域核对策略</text>
+<line x1="82" x2="950" y1="502.0" y2="502.0" stroke="#e1e0d9"/>
+<text x="72.0" y="506.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#898781" text-anchor="end" class="tnum">0</text>
+<line x1="82" x2="950" y1="420.8" y2="420.8" stroke="#e1e0d9"/>
+<text x="72.0" y="424.8" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#898781" text-anchor="end" class="tnum">10</text>
+<line x1="82" x2="950" y1="339.6" y2="339.6" stroke="#e1e0d9"/>
+<text x="72.0" y="343.6" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#898781" text-anchor="end" class="tnum">20</text>
+<line x1="82" x2="950" y1="258.4" y2="258.4" stroke="#e1e0d9"/>
+<text x="72.0" y="262.4" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#898781" text-anchor="end" class="tnum">30</text>
+<line x1="82" x2="950" y1="177.2" y2="177.2" stroke="#e1e0d9"/>
+<text x="72.0" y="181.2" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#898781" text-anchor="end" class="tnum">40</text>
+<line x1="82" x2="950" y1="96.0" y2="96.0" stroke="#e1e0d9"/>
+<text x="72.0" y="100.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#898781" text-anchor="end" class="tnum">50</text>
+<line x1="82.0" x2="82.0" y1="96" y2="502" stroke="#e1e0d9" stroke-opacity="0.55"/>
+<text x="82.0" y="524.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#898781" text-anchor="middle" class="tnum">0</text>
+<line x1="255.6" x2="255.6" y1="96" y2="502" stroke="#e1e0d9" stroke-opacity="0.55"/>
+<text x="255.6" y="524.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#898781" text-anchor="middle" class="tnum">20</text>
+<line x1="429.2" x2="429.2" y1="96" y2="502" stroke="#e1e0d9" stroke-opacity="0.55"/>
+<text x="429.2" y="524.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#898781" text-anchor="middle" class="tnum">40</text>
+<line x1="602.8" x2="602.8" y1="96" y2="502" stroke="#e1e0d9" stroke-opacity="0.55"/>
+<text x="602.8" y="524.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#898781" text-anchor="middle" class="tnum">60</text>
+<line x1="776.4" x2="776.4" y1="96" y2="502" stroke="#e1e0d9" stroke-opacity="0.55"/>
+<text x="776.4" y="524.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#898781" text-anchor="middle" class="tnum">80</text>
+<line x1="950.0" x2="950.0" y1="96" y2="502" stroke="#e1e0d9" stroke-opacity="0.55"/>
+<text x="950.0" y="524.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#898781" text-anchor="middle" class="tnum">100</text>
+<line x1="82" x2="82" y1="96" y2="502" stroke="#c3c2b7" stroke-width="1.2"/>
+<line x1="82" x2="950" y1="502" y2="502" stroke="#c3c2b7" stroke-width="1.2"/>
+<text x="516.0" y="556.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="400" fill="#52514e" text-anchor="middle" class="">维护战役时长 (s)</text>
+<text x="22.0" y="299.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="400" fill="#52514e" text-anchor="middle" transform="rotate(-90 22 299.0)" class="">误操作窗口总时长 (s)</text>
+<circle cx="229.6" cy="424.9" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜shared-fast seed=1 (completed)｜维护战役时长 (s)=17.0s，误操作窗口总时长 (s)=9.5s</title></circle>
+<circle cx="229.6" cy="419.3" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜shared-fast seed=2 (completed)｜维护战役时长 (s)=17.0s，误操作窗口总时长 (s)=10.2s</title></circle>
+<circle cx="229.6" cy="413.3" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜shared-fast seed=3 (completed)｜维护战役时长 (s)=17.0s，误操作窗口总时长 (s)=10.9s</title></circle>
+<circle cx="229.6" cy="418.6" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜shared-fast seed=4 (completed)｜维护战役时长 (s)=17.0s，误操作窗口总时长 (s)=10.3s</title></circle>
+<circle cx="225.2" cy="404.0" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜shared-fast seed=5 (completed)｜维护战役时长 (s)=16.5s，误操作窗口总时长 (s)=12.1s</title></circle>
+<circle cx="277.3" cy="355.9" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜shared-slow seed=1 (completed)｜维护战役时长 (s)=22.5s，误操作窗口总时长 (s)=18.0s</title></circle>
+<circle cx="268.6" cy="241.1" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜shared-slow seed=2 (completed)｜维护战役时长 (s)=21.5s，误操作窗口总时长 (s)=32.1s</title></circle>
+<circle cx="277.3" cy="166.7" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜shared-slow seed=3 (completed)｜维护战役时长 (s)=22.5s，误操作窗口总时长 (s)=41.3s</title></circle>
+<circle cx="259.9" cy="329.8" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜shared-slow seed=4 (completed)｜维护战役时长 (s)=20.5s，误操作窗口总时长 (s)=21.2s</title></circle>
+<circle cx="281.6" cy="327.4" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜shared-slow seed=5 (completed)｜维护战役时长 (s)=23.0s，误操作窗口总时长 (s)=21.5s</title></circle>
+<circle cx="429.2" cy="454.4" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜batch-normal seed=1 (completed)｜维护战役时长 (s)=40.0s，误操作窗口总时长 (s)=5.9s</title></circle>
+<circle cx="437.9" cy="454.2" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜batch-normal seed=2 (completed)｜维护战役时长 (s)=41.0s，误操作窗口总时长 (s)=5.9s</title></circle>
+<circle cx="433.5" cy="438.7" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜batch-normal seed=3 (completed)｜维护战役时长 (s)=40.5s，误操作窗口总时长 (s)=7.8s</title></circle>
+<circle cx="429.2" cy="448.1" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜batch-normal seed=4 (completed)｜维护战役时长 (s)=40.0s，误操作窗口总时长 (s)=6.6s</title></circle>
+<circle cx="433.5" cy="439.2" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜batch-normal seed=5 (completed)｜维护战役时长 (s)=40.5s，误操作窗口总时长 (s)=7.7s</title></circle>
+<circle cx="611.5" cy="397.7" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜batch-slow seed=1 (completed)｜维护战役时长 (s)=61.0s，误操作窗口总时长 (s)=12.8s</title></circle>
+<circle cx="411.8" cy="377.4" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜batch-slow seed=2 (completed)｜维护战役时长 (s)=38.0s，误操作窗口总时长 (s)=15.3s</title></circle>
+<circle cx="381.5" cy="389.5" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜batch-slow seed=3 (completed)｜维护战役时长 (s)=34.5s，误操作窗口总时长 (s)=13.9s</title></circle>
+<circle cx="364.1" cy="355.8" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜batch-slow seed=4 (completed)｜维护战役时长 (s)=32.5s，误操作窗口总时长 (s)=18.0s</title></circle>
+<circle cx="446.6" cy="389.7" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜batch-slow seed=5 (completed)｜维护战役时长 (s)=42.0s，误操作窗口总时长 (s)=13.8s</title></circle>
+<circle cx="585.4" cy="395.5" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜bmc-disconnect seed=1 (completed)｜维护战役时长 (s)=58.0s，误操作窗口总时长 (s)=13.1s</title></circle>
+<circle cx="576.8" cy="388.3" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜bmc-disconnect seed=2 (completed)｜维护战役时长 (s)=57.0s，误操作窗口总时长 (s)=14.0s</title></circle>
+<circle cx="581.1" cy="372.8" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜bmc-disconnect seed=3 (completed)｜维护战役时长 (s)=57.5s，误操作窗口总时长 (s)=15.9s</title></circle>
+<circle cx="576.8" cy="385.5" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜bmc-disconnect seed=4 (completed)｜维护战役时长 (s)=57.0s，误操作窗口总时长 (s)=14.3s</title></circle>
+<circle cx="585.4" cy="364.8" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜bmc-disconnect seed=5 (completed)｜维护战役时长 (s)=58.0s，误操作窗口总时长 (s)=16.9s</title></circle>
+<circle cx="446.6" cy="273.0" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜bmc-flaky seed=1 (completed)｜维护战役时长 (s)=42.0s，误操作窗口总时长 (s)=28.2s</title></circle>
+<circle cx="238.2" cy="269.4" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜bmc-flaky seed=2 (completed)｜维护战役时长 (s)=18.0s，误操作窗口总时长 (s)=28.6s</title></circle>
+<circle cx="581.1" cy="345.4" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜bmc-flaky seed=3 (completed)｜维护战役时长 (s)=57.5s，误操作窗口总时长 (s)=19.3s</title></circle>
+<circle cx="585.4" cy="371.3" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜bmc-flaky seed=4 (completed)｜维护战役时长 (s)=58.0s，误操作窗口总时长 (s)=16.1s</title></circle>
+<circle cx="581.1" cy="358.1" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜bmc-flaky seed=5 (completed)｜维护战役时长 (s)=57.5s，误操作窗口总时长 (s)=17.7s</title></circle>
+<circle cx="368.4" cy="270.3" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜mixed-fleet seed=1 (completed)｜维护战役时长 (s)=33.0s，误操作窗口总时长 (s)=28.5s</title></circle>
+<circle cx="359.8" cy="164.7" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜mixed-fleet seed=2 (completed)｜维护战役时长 (s)=32.0s，误操作窗口总时长 (s)=41.5s</title></circle>
+<circle cx="346.7" cy="295.2" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜mixed-fleet seed=3 (completed)｜维护战役时长 (s)=30.5s，误操作窗口总时长 (s)=25.5s</title></circle>
+<circle cx="403.2" cy="339.9" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜mixed-fleet seed=4 (completed)｜维护战役时长 (s)=37.0s，误操作窗口总时长 (s)=20.0s</title></circle>
+<circle cx="381.5" cy="271.2" r="5.5" fill="#2a78d6" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>主机回执策略｜mixed-fleet seed=5 (completed)｜维护战役时长 (s)=34.5s，误操作窗口总时长 (s)=28.4s</title></circle>
+<circle cx="273.0" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜shared-fast seed=1 (completed)｜维护战役时长 (s)=22.0s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="286.0" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜shared-fast seed=2 (completed)｜维护战役时长 (s)=23.5s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="294.7" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜shared-fast seed=3 (completed)｜维护战役时长 (s)=24.5s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="294.7" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜shared-fast seed=4 (completed)｜维护战役时长 (s)=24.5s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="294.7" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜shared-fast seed=5 (completed)｜维护战役时长 (s)=24.5s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="498.6" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜shared-slow seed=1 (completed)｜维护战役时长 (s)=48.0s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="555.1" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜shared-slow seed=2 (completed)｜维护战役时长 (s)=54.5s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="611.5" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜shared-slow seed=3 (completed)｜维护战役时长 (s)=61.0s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="550.7" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜shared-slow seed=4 (completed)｜维护战役时长 (s)=54.0s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="420.5" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜shared-slow seed=5 (completed)｜维护战役时长 (s)=39.0s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="498.6" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜batch-normal seed=1 (completed)｜维护战役时长 (s)=48.0s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="537.7" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜batch-normal seed=2 (completed)｜维护战役时长 (s)=52.5s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="546.4" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜batch-normal seed=3 (completed)｜维护战役时长 (s)=53.5s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="520.3" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜batch-normal seed=4 (completed)｜维护战役时长 (s)=50.5s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="537.7" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜batch-normal seed=5 (completed)｜维护战役时长 (s)=52.5s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="546.4" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜batch-slow seed=1 (completed)｜维护战役时长 (s)=53.5s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="659.2" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜batch-slow seed=2 (completed)｜维护战役时长 (s)=66.5s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="737.3" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜batch-slow seed=3 (completed)｜维护战役时长 (s)=75.5s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="759.0" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜batch-slow seed=4 (completed)｜维护战役时长 (s)=78.0s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="572.4" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜batch-slow seed=5 (completed)｜维护战役时长 (s)=56.5s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="216.5" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜bmc-disconnect seed=1 (blocked)｜维护战役时长 (s)=15.5s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="216.5" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜bmc-disconnect seed=2 (blocked)｜维护战役时长 (s)=15.5s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="216.5" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜bmc-disconnect seed=3 (blocked)｜维护战役时长 (s)=15.5s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="216.5" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜bmc-disconnect seed=4 (blocked)｜维护战役时长 (s)=15.5s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="216.5" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜bmc-disconnect seed=5 (blocked)｜维护战役时长 (s)=15.5s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="498.6" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜bmc-flaky seed=1 (completed)｜维护战役时长 (s)=48.0s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="585.4" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜bmc-flaky seed=2 (completed)｜维护战役时长 (s)=58.0s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="442.2" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜bmc-flaky seed=3 (completed)｜维护战役时长 (s)=41.5s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="607.1" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜bmc-flaky seed=4 (completed)｜维护战役时长 (s)=60.5s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="806.8" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜bmc-flaky seed=5 (completed)｜维护战役时长 (s)=83.5s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="611.5" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜mixed-fleet seed=1 (completed)｜维护战役时长 (s)=61.0s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="620.2" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜mixed-fleet seed=2 (completed)｜维护战役时长 (s)=62.0s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="598.5" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜mixed-fleet seed=3 (completed)｜维护战役时长 (s)=59.5s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="537.7" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜mixed-fleet seed=4 (completed)｜维护战役时长 (s)=52.5s，误操作窗口总时长 (s)=0.0s</title></circle>
+<circle cx="602.8" cy="502.0" r="5.5" fill="#eb6834" fill-opacity="0.85" stroke="#fcfcfb" stroke-width="2"><title>域核对策略｜mixed-fleet seed=5 (completed)｜维护战役时长 (s)=60.0s，误操作窗口总时长 (s)=0.0s</title></circle>
+<text x="82.0" y="572.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#898781" text-anchor="start" class="">悬停节点查看场景与种子；断线组域核对点位于 x≈预检耗时、y=0。</text>
+</svg>

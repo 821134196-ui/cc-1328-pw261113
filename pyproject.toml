@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "powerfleet"
+version = "1.0.0"
+description = "本地模拟机群电源维护工具：主机回执推进 vs 故障域核对推进的时长与误操作窗口对比"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "powerfleet demo" }]
+keywords = ["simulation", "power-management", "bmc", "discrete-event", "reliability"]
+dependencies = []
+
+[project.scripts]
+powerfleet = "powerfleet.cli:main"
+
+[tool.setuptools]
+packages = ["powerfleet"]
+
+[tool.unittest]
+start-dir = "tests"
